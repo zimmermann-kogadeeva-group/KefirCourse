@@ -1,0 +1,9 @@
+[submodule "PracticalSession6_16SrRNA_Metabolomics_Day4"]
+	path = PracticalSession6_16SrRNA_Metabolomics_Day4
+	url = https://git.embl.de/grp-zimmermann-kogadeeva/embo_mcd22.git
+[submodule "PracticalSession7_Modelling_Daniel_Day5"]
+	path = PracticalSession7_Modelling_Daniel_Day5
+	url = https://github.com/cdanielmachado/embo_mcd22
+[submodule "PracticalSession7_Modelling_Francisco_Day5"]
+	path = PracticalSession7_Modelling_Francisco_Day5
+	url = https://github.com/franciscozorrilla/EMBOMicroCom.git
