@@ -7,3 +7,6 @@
 [submodule "PracticalSession7_Modelling_Francisco_Day5"]
 	path = PracticalSession7_Modelling_Francisco_Day5
 	url = https://github.com/franciscozorrilla/EMBOMicroCom.git
+[submodule "NanoCLUST"]
+	path = NanoCLUST
+	url = https://git.embl.de/grp-zimmermann-kogadeeva/NanoCLUST
