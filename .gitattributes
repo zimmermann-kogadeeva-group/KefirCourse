@@ -1,1 +1,2 @@
 PracticalSession7_Modelling_Daniel_Day5/notebooks/*.ipynb filter=
+*.JPG filter=lfs diff=lfs merge=lfs -text
