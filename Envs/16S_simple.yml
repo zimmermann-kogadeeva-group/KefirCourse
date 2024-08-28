@@ -1,0 +1,6 @@
+name: 16S
+channels:
+  - conda-forge
+dependencies:
+  - r-tidyverse
+prefix: /opt/miniforge3/envs/16S

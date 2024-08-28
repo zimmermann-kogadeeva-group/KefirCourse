@@ -1,0 +1,6 @@
+name: nanoclust
+channels:
+  - conda-forge
+dependencies:
+  - nextflow==21.10.6
+prefix: /opt/miniforge3/envs/nanoclust

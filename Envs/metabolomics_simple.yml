@@ -1,0 +1,16 @@
+name: metabolomics
+channels:
+  - conda-forge
+dependencies:
+  - r-xlsx
+  - r-coin
+  - r-stringr
+  - r-data.table
+  - r-reader
+  - r-ggplot2
+  - r-vegan
+  - r-knitr
+  - ca-certificates
+  - openssl
+  - r-tidyverse
+prefix: /opt/miniforge3/envs/metabolomics
