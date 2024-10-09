@@ -4,9 +4,9 @@
 [submodule "NanoCLUST"]
 	path = NanoCLUST
 	url = https://git.embl.de/grp-zimmermann-kogadeeva/NanoCLUST
-[submodule "PracticalSession7_Modeling_Daniel_Day5"]
-	path = PracticalSession7_Modeling_Daniel_Day5
-	url = https://github.com/cdanielmachado/embo_mcd24.git
-[submodule "PracticalSession7_Modeling_Francisco_Day5"]
-	path = PracticalSession7_Modeling_Francisco_Day5
-	url = https://github.com/franciscozorrilla/EMBOMicroCom2
+[submodule "PracticalSession7_IntroFBA_Day5"]
+	path = PracticalSession7_IntroFBA_Day5
+	url = https://github.com/franciscozorrilla/EMBOMicroCom2.git
+[submodule "PracticalSession7_CommunityModelling_Day5"]
+	path = PracticalSession7_CommunityModelling_Day5
+	url = https://github.com/franciscozorrilla/EMBOMicroCom.git
